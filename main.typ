@@ -109,7 +109,7 @@ Jeg anbefaler at du lager en egen mappe til programmeringen i matematikk. Du vel
 = Installasjon av programvare
 For å kunne bruke Jupyter Notebooks må vi installere to programmer: Anaconda og Visual Studio Code.
 
-- Anaconda er en samling av Python og mange tilleggsprogrammer. Det er en stor pakke som egentlig er litt _overkill_ sammenlignet med hva vi trenger i videregående, men du trenger kun å installere Anaconda en gang. Etter installasjonen trenger du egentlig ikke tenke på det igjen.
+- Anaconda er en samling av Python og mange tilleggsprogrammer. Det er en stor pakke som egentlig er litt _overkill_ sammenlignet med hva vi trenger i videregående, men du trenger kun å installere Anaconda en gang. 
 - Visual Studio Code er programmet vi skriver koden vår i.
 
 == Framgangsmåte for installasjon av programmer
@@ -208,7 +208,7 @@ Ved siden av boksene så finnes det en liten avspillingsknapp #sym.triangle.stro
   caption: [Opprett bokser og kjør kode],
 ) <notebook>
 
-Legg gjerne merke til at notatblokken min _ikke_ er lagret enda. Det kan du se ved filen heter `Untitled-1.ipynb`, samtidig som du ser en hvit sirkel ved siden av filnavnet.
+Legg gjerne merke til at notatblokken min _ikke_ er lagret enda. Det kan du se ved at filen heter `Untitled-1.ipynb`, samtidig som du ser en hvit sirkel ved siden av filnavnet.
 
 #showybox(
   title: [#emoji.floppy Lagre ofte!],
@@ -259,31 +259,23 @@ Dette gjør det lettere å lære nye biblioteker.
 
 === Hjelpefunksjoner i notatblokker
 Selv uten internett kan du finne ut mye om hvordan funksjoner og pakker fungerer.
-Notatblokker har flere innebygde hjelpefunksjoner:
 
-+ *Spørsmålstegn `?`:*
-  Viser dokumentasjon om en funksjon eller klasse.
-  ```python
-   import random
-   random.randint?
-   ```
+Hvis du skriver `?` etter navnet på en funksjon så får du opp en kort dokumentasjon av funksjonen. Til venstre har jeg satt spørsmålstegn etter `randint()`-funksjonen for å finne ut hvordan denne fungerer. Til høyre ser du svaret fra Jupyter Notebook.
 
-+ *Dobbelt spørsmålstegn `??`:*
-  Viser mer detaljert informasjon, ofte inkludert kildekoden.
-  ```python
-   random.randint??
-   ```
-
-+ *Tab-fullføring:*
-  Hvis du skriver `random.` og trykker på #kbd[Tab], får du opp en liste over alle tilgjengelige funksjoner i `random`-pakken.
-
-+ *`help()`-funksjonen:*
-  Du kan også bruke den innebygde `help()` i Python:
-  ```python
-   help(round)
-   ```
-
-Dere har altså tilgang til mange hjelpefunksjoner selv om dere ikke er tilkoblet internett.
+#grid(columns: (1fr,2fr), column-gutter: 1em, 
+[
+```python
+import random
+random.randint?
+```
+],
+[
+```text
+Signature: random.randint(a, b)
+Docstring:
+Return random integer in range [a, b], including both end points.
+```
+])
 
 
 == Feilsøking i notatblokker
@@ -331,23 +323,16 @@ Etter at du har opprettet en ny tekstblokk med `+ Markdown`-knappen er du klar t
 === Enkel formatering i Markdown
 ```markdown
 # Overskrift på nivå 1
-## Overskrift på nivå 2
 ### Overskrift på nivå 3
-
 *Stjerner rundt teksten uthever teksten med kursiv*
 **Doble stjerner uthever teksten med fet skrift**
 
 En tom linje starter et nytt avsnitt.
 
 - En liste starter med bindestrek
-
-1. En nummerert liste starter med tall og punktum
-2. og fortsetter på denne måten.
+1. Nummererte lister begynner med tall og punktum
 
 Matematikk på linje med teksten skrives som $x=2$
-Mens matematikk som skal vises på egne linjer skrives med doble dollartegn ↓
-$$ f(x) = x^2 $$
-
 ```
 
 === Skrive matematikk i Markdown
@@ -379,7 +364,7 @@ $$\sum_{i=1}^n 2^{i-1} = 1+2+4+8+\dots$$
 For å vise ferdig formatert tekst så kan du trykke på #sym.checkmark eller hurtigtastene #kbd[Shift Enter] eller #kbd[Esc], se #ref(<vis-markdown>).
 
 #figure(
-  image("assets/vis-markdown.png", width: 100%),
+  image("assets/vis-markdown.png", width: 80%),
   caption: [Markdownkode i redigeringsmodus og visningsmodus],
 ) <vis-markdown>
 
